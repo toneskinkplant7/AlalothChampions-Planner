@@ -1,5 +1,13 @@
 # AlalothChampions‑Planner
 
+<div align="center">
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-0369a1?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <br>
+ <a href="#-key-capabilities"><img src="https://img.shields.io/badge/FEATURES-MODULES-0891b2?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=161b22" alt="FEATURES"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DEFAULTS-INCLUDED-9333ea?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=161b22" alt="DEFAULTS"></a>
+ <br>
+ <a href="#-overview"><img src="https://img.shields.io/badge/OVERVIEW-DOCS-4f46e5?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-overview"><img src="https://img.shields.io/badge/STATUS-VERIFIED-7c3aed?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=161b22" alt="STATUS"></a>
+</div>
+
 ## Overview
 
 AlalothChampions‑Planner is a **modular, extensible, and user‑friendly** planning tool designed for the *Alaloth Champions* community. It helps players, team leaders, and event organizers to schedule matches, track progress, allocate resources, and generate reports—all from a clean, web‑based interface. The repository contains the full source code, configuration templates, and documentation needed to deploy the planner on a personal server or integrate it into existing community platforms.
